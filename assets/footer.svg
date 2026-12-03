@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Cybersecurity footer">
+<defs><linearGradient id="g"><stop stop-color="#d97706"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#0b1736"/></linearGradient></defs>
+<rect width="1200" height="120" rx="16" fill="#030712"/>
+<path d="M0 60H1200M0 72H1200" stroke="url(#g)" stroke-width="2" opacity=".8"/>
+<g fill="#fbbf24"><circle cx="90" cy="66" r="4"/><circle cx="1110" cy="66" r="4"/></g>
+<text x="600" y="45" text-anchor="middle" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="19" letter-spacing="5">SECURE BY DESIGN</text>
+<text x="600" y="101" text-anchor="middle" fill="#67e8f9" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">CERBERUS • CYBERSECURITY • EDTECH</text>
+</svg>
