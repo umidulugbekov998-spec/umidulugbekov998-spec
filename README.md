@@ -3,7 +3,7 @@
 <img src="assets/cerberus-banner.svg" width="100%" alt="Cerberus cybersecurity banner"/>
 
 <a href="https://inglizcenter.uz/"><img src="https://img.shields.io/badge/INGLIZCENTER.UZ-Visit%20Platform-fbbf24?style=for-the-badge&logo=googlechrome&logoColor=111827" alt="Website"/></a>
-<a href="https://t.me/ingliz_testbot"><img src="https://img.shields.io/badge/TELEGRAM-Open%20Bot-22d3ee?style=for-the-badge&logo=telegram&logoColor=111827" alt="Telegram"/></a>
+<a href="https://t.me/cerberussec"><img src="https://img.shields.io/badge/TELEGRAM-@cerberussec-22d3ee?style=for-the-badge&logo=telegram&logoColor=111827" alt="Telegram"/></a>
 <img src="https://komarev.com/ghpvc/?username=umidulugbekov998-spec&style=for-the-badge&color=0b1736&label=PROFILE+VIEWS" alt="Profile views"/>
 
 <br/>
@@ -155,7 +155,7 @@ A Telegram-based companion to the learning platform.
 <div align="center">
 
 <a href="https://inglizcenter.uz/"><img src="https://img.shields.io/badge/WEBSITE-INGLIZCENTER.UZ-fbbf24?style=for-the-badge&logo=googlechrome&logoColor=111827"/></a>
-<a href="https://t.me/ingliz_testbot"><img src="https://img.shields.io/badge/TELEGRAM-@ingliz__testbot-22d3ee?style=for-the-badge&logo=telegram&logoColor=111827"/></a>
+<a href="https://t.me/cerberussec"><img src="https://img.shields.io/badge/TELEGRAM-@cerberussec-22d3ee?style=for-the-badge&logo=telegram&logoColor=111827"/></a>
 
 <br/><br/>
 
